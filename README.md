@@ -1,5 +1,9 @@
 # The World Today — 5 December 2026 in one image
 
+[![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/GuaiShoui/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/GuaiShoui/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+
 Entry for make.fun bounty ["Sum up 5 December's world news in one image"](https://make.fun/bounty/news-image-20261205) ($100, 50 places paid, deadline 7 Dec 2026 00:00 UTC / 08:00 CST).
 
 ## What it does
